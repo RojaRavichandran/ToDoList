@@ -1,8 +1,8 @@
 
 import './Profile.css'
 import "bootstrap-icons/font/bootstrap-icons.css";
-
 import profile_photo from '..//..//..//public/photo.png'
+
 const Profile = () => {
   return (
     

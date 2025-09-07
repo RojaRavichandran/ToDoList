@@ -1,0 +1,96 @@
+/* ===== Root & Base Styles (added) ===== */
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh; 
+  text-align: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: center;
+  padding: 20px; 
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;  /* keeps layout neat on large screens */
+  padding: 10px;
+}
+
+input, button {
+  width: 100%;
+  max-width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  #root {
+    padding: 40px; 
+  }
+
+  input, button {
+    width: auto;
+    min-width: 150px;
+  }
+}
+
+/* ===== Your Existing Styles (unchanged) ===== */
+body, html {
+  height: 100%;
+  margin: 0;
+  background-image: url(..//..//..//public/depositphotos_191161840-stock-illustration-vector-travel-pattern-travel-seamless.jpg); /* full width */
+}
+
+.todo-container {
+  min-height: 100vh;         
+  width: 100%; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;       
+  padding: 20px;
+}
+
+input.form-control:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.h1tag {
+  margin-top: 230px;
+  margin-bottom: 50px;
+}
+
+.todo-container h1 {
+  background-image: none !important;
+}
+
+.textbox {
+  border: 2px solid black;
+}
+
+.inputtag {
+  /* width: 600px; */
+  margin: 10px auto;
+}
+
+.list {
+  border: 1px solid black;
+  /* width: 600px; */
+  margin: 0px auto;
+}
+
+.btnlast {
+  /* margin-left: 300px; */
+}
+
+.textcolor {
+  color: black;
+  /* box-shadow: 0px 0px 20px rgb(7, 123, 115); */
+  background: none;
+}
